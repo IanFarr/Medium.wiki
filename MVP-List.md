@@ -19,3 +19,5 @@ Medium is a clone of the popular publishing platform by the same name. Users can
 ### 5. Likes and Follows (1 day)
 - Users can like individual stories
 - Users can follow writers to subscribe to their articles
+
+### 7. Production README (0.5 days)
