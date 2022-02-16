@@ -12,10 +12,10 @@ Medium is a clone of the popular publishing platform by the same name. Users can
 - Users can click on an article to display it in full
 - Information on the writer will be displayed including buttons to follow and view more of the writers articles
 
-### 4. Commenting on Stories
+### 4. Commenting on Stories (2 days)
 - Users can add comments to stories
 - Comments will be displayed below the stories
 
-### 5. Likes and Follows
+### 5. Likes and Follows (1 day)
 - Users can like individual stories
 - Users can follow writers to subscribe to their articles
