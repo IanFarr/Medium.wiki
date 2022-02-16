@@ -1,1 +1,1 @@
-## [MVP List](https://github.com/IanFarr/Medium/wiki/MVP-List)
+- [MVP List](https://github.com/IanFarr/Medium/wiki/MVP-List)
