@@ -1,1 +1,2 @@
 - [MVP List](https://github.com/IanFarr/Medium/wiki/MVP-List)
+- [Schema](https://github.com/IanFarr/Medium/wiki/MVP-List)
