@@ -14,7 +14,7 @@
 
 ### `articles`
 * `GET /api/articles` - returns relevant articles
-* `GET /api/articles/:id` - returns specific article (along with relevant likes)
+* `GET /api/articles/:id` - returns specific article (along with relevant likes and comments)
 * `POST /api/articles` - create an article
 * `PATCH /api/articles/:id` - edit an article
 * `DELETE /api/articles/:id` - delete an article
