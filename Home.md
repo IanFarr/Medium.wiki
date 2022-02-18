@@ -1,3 +1,4 @@
 - [MVP List](https://github.com/IanFarr/Medium/wiki/MVP-List)
 - [Schema](https://github.com/IanFarr/Medium/wiki/Schema)
 - [Backend Routes](https://github.com/IanFarr/Medium/wiki/Backend-Routes)
+- [State Shape](https://github.com/IanFarr/Medium/wiki/State-Shape)
